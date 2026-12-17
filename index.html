@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PiesLivianos · Parches Kinoki para pies</title>
+<meta name="claude:search" content="Landing de PiesLivianos: parches Kinoki para pies con pago contra entrega en Colombia. Galería, ofertas 1/2/3 cajas, urgencia, depoimentos y formulario COD. Estilo spa nocturno en verde bambú, crema y rojo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--g:#1f4d3a;--g2:#2f6b4f;--cr:#f6f1e7;--ink:#1d1b18;--mut:#5c5a55;--red:#c41e2a;--line:#e4ddcf;--w:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#e9e4da;color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif;overflow-x:clip}
+.pg{max-width:480px;margin:0 auto;background:var(--w)}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif;line-height:1.08;margin:0}
+h2{font-size:28px;text-align:center}
+img{display:block;width:100%;height:auto}
+.sec{padding:36px 18px}
+.sub{color:var(--mut);text-align:center;margin:8px 0 0;font-size:16px}
+.btn{display:block;width:100%;border:0;border-radius:12px;background:var(--red);color:#fff;font:800 19px Outfit,sans-serif;padding:17px 12px;text-align:center;text-decoration:none;cursor:pointer;box-shadow:0 6px 0 #8e121b}
+.btn small{display:block;font:600 13px Inter,sans-serif;opacity:.9;margin-top:2px}
+.btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #f0b429;outline-offset:2px}
+.ph{background:var(--cr);border:2px dashed #c9bfa9;border-radius:14px;color:var(--mut);display:grid;place-items:center;text-align:center;padding:20px;font-size:14px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="pg">
+
+<!-- ===== Barra de avisos + urgencia ===== -->
+<style>
+.bar{background:var(--g);color:#fff;font-size:13px;font-weight:600;text-align:center;padding:9px 10px}
+.ubar{background:var(--red);color:#fff;font-size:13px;font-weight:700;text-align:center;padding:10px 12px;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap}
+.ubar .clock{display:inline-flex;gap:4px;align-items:center}
+.ubar .clock b{background:#fff;color:var(--red);border-radius:5px;padding:2px 6px;font:800 14px Outfit,sans-serif;min-width:28px;display:inline-block}
+</style>
+<div class="bar">PiesLivianos · Envío GRATIS a toda Colombia · Pagas al recibir</div>
+<div class="ubar">🔥 Oferta de hoy termina en <span class="clock" id="countdown"><b id="cd-h">00</b>:<b id="cd-m">00</b>:<b id="cd-s">00</b></span></div>
+
+<!-- ===== Bloco do produto ===== -->
+<style>
+.gal{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none}
+.gal::-webkit-scrollbar{display:none}
+.gal img{flex:0 0 100%;scroll-snap-align:start;aspect-ratio:1;object-fit:cover}
+.dots{display:flex;gap:6px;justify-content:center;padding:10px 0 0}
+.dots button{width:8px;height:8px;border-radius:9px;border:0;padding:0;background:#cfc7b6;cursor:pointer}
+.dots button.on{background:var(--g);width:22px}
+.gwrap{position:relative}
+.gnav{position:absolute;top:50%;transform:translateY(-50%);width:40px;height:40px;border-radius:40px;border:0;background:#fffd;font-size:20px;cursor:pointer;box-shadow:0 2px 8px #0003}
+.gnav.p{left:8px}.gnav.n{right:8px}
+.pb{padding:18px}
+.pb h1{font-size:30px}
+.pb .lead{color:var(--mut);margin:8px 0 14px}
+.offers{display:grid;gap:10px;margin:0 0 14px}
+.of{display:flex;align-items:center;gap:12px;border:2px solid var(--line);border-radius:12px;padding:12px;cursor:pointer;position:relative}
+.of input{width:20px;height:20px;accent-color:var(--g);flex:none}
+.of b{font-family:Outfit;font-size:17px;display:block}
+.of span{font-size:13px;color:var(--mut)}
+.of .pr{margin-left:auto;text-align:right}
+.of .pr b{font-size:19px}
+.of .pr s{font-size:13px;color:#999}
+.of:has(input:checked){border-color:var(--g);background:#f1f7f3}
+.tag{position:absolute;top:-10px;left:44px;background:var(--red);color:#fff;font-size:11px;font-weight:700;padding:2px 8px;border-radius:20px}
+.eta{background:#f1f7f3;border-radius:10px;padding:10px 12px;font-size:14px;margin:12px 0}
+.eta b{color:var(--g)}
+.seals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:14px 0}
+.seals div{background:var(--cr);border-radius:10px;padding:10px 6px;text-align:center;font-size:12px;font-weight:600}
+.seals svg{width:26px;height:26px;display:block;margin:0 auto 4px;stroke:var(--g);fill:none;stroke-width:1.8}
+.mf details{border-bottom:1px solid var(--line);padding:12px 2px}
+.mf summary{font-weight:700;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:10px}
+.mf summary::after{content:"+";color:var(--g);font-size:20px;line-height:1}
+.mf details[open] summary::after{content:"–"}
+.mf p{margin:8px 0 0;color:var(--mut);font-size:15px}
+</style>
+<div class="gwrap">
+  <div class="gal" id="gal">
+    <img src="img/hero-cama-caja.jpg" alt="Caja de parches Kinoki junto a la cama con los parches puestos en los pies">
+    <img src="img/orig-caja.jpg" alt="Caja de parches Kinoki con 10 parches">
+    <img src="img/flatlay.jpg" alt="Caja abierta con los 10 parches sobre bandeja de madera">
+    <img src="img/como-aplicar.jpg" alt="Manos pegando un parche en la planta del pie">
+    <img src="img/cama-medias.jpg" alt="Mujer descansando en la cama con medias puestas">
+    <img src="img/manana.jpg" alt="Mujer despertando descansada y estirándose">
+    <img src="img/orig-pasos.jpg" alt="Cuatro pasos para pegar el parche">
+  </div>
+  <button class="gnav p" id="gp" aria-label="Imagen anterior">‹</button>
+  <button class="gnav n" id="gn" aria-label="Imagen siguiente">›</button>
+</div>
+<div class="dots" id="dots"></div>
+
+<div class="pb">
+  <p style="margin:0 0 6px;font:700 13px Outfit,sans-serif;color:var(--g);letter-spacing:.04em;text-transform:uppercase">PiesLivianos</p>
+  <h1>Parches Kinoki para pies</h1>
+  <p class="lead">Pégalos antes de dormir y regálale a tus pies un descanso de spa en casa.</p>
+
+  <div class="offers" id="offers">
+    <label class="of"><input type="radio" name="of" id="of1" value="1"><div><b>1 caja</b><span>10 parches · 5 noches</span></div><div class="pr"><b>$ 47.900</b></div></label>
+    <label class="of"><span class="tag">MÁS VENDIDO</span><input type="radio" name="of" id="of2" value="2" checked><div><b>2 cajas</b><span>20 parches · ahorras $ 37.900</span></div><div class="pr"><s>$ 95.800</s><b>$ 57.900</b></div></label>
+    <label class="of"><span class="tag">MEJOR PRECIO</span><input type="radio" name="of" id="of3" value="3"><div><b>3 cajas</b><span>30 parches · para compartir</span></div><div class="pr"><s>$ 143.700</s><b>$ 67.900</b></div></label>
+  </div>
+
+  <a class="btn" href="#pedido">QUIERO MIS PARCHES HOY<small>Oferta por tiempo limitado · Pagas al recibir</small></a>
+
+  <div class="urg-row" style="display:flex;gap:8px;margin:12px 0 0;font-size:13px;font-weight:600;flex-wrap:wrap">
+    <span style="background:#fff3f0;color:var(--red);border-radius:8px;padding:6px 10px">⚠️ Solo quedan <b id="stock">17</b> cajas hoy</span>
+    <span style="background:#f1f7f3;color:var(--g);border-radius:8px;padding:6px 10px">👁️ <b id="viewers">23</b> personas viendo esto</span>
+  </div>
+
+  <div class="eta">🚚 Pide hoy y recíbelo entre el <b id="eta1">—</b> y el <b id="eta2">—</b></div>
+  <div class="social-proof" style="margin-top:10px;font-size:13px;color:var(--mut);text-align:center">✅ <b id="sold-today">38</b> clientas pidieron en las últimas 24 h</div>
+
+  <div class="seals">
+    <div><svg viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="12" rx="2"/><circle cx="12" cy="12" r="2.5"/></svg>Pago contra entrega</div>
+    <div><svg viewBox="0 0 24 24"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.6"/><circle cx="17" cy="17.5" r="1.6"/></svg>Envío gratis</div>
+    <div><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 7.8-8 9-4.6-1.2-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg>Garantía 15 días</div>
+  </div>
+
+  <div class="mf">
+    <details><summary>¿Cómo se usan?</summary><p>Lava y seca la planta del pie, pega un parche en cada pie antes de dormir y retíralo al despertar. Toma menos de 1 minuto.</p></details>
+    <details><summary>¿Se despegan en la noche?</summary><p>Tienen adhesivo en todo el borde. Si quieres más firmeza, ponte unas medias de algodón encima.</p></details>
+    <details><summary>¿Cuándo me llega?</summary><p>Entre 2 y 5 días hábiles según tu ciudad. Te escribimos por WhatsApp para confirmar tu pedido.</p></details>
+    <details><summary>¿Tengo que pagar antes?</summary><p>No. Pagas en efectivo cuando el pedido llega a tu casa.</p></details>
+  </div>
+</div>
+
+<!-- ===== 1. Hero ===== -->
+<style>.hero{background:var(--g);color:#fff;text-align:center}.hero h2{font-size:32px}.hero .sub{color:#d7e7dd}</style>
+<section class="sec hero">
+  <h2>Tus pies cargan contigo todo el día</h2>
+  <p class="sub">Dales 1 minuto esta noche. Mira cómo funciona el ritual Kinoki 👇</p>
+</section>
+
+<!-- ===== 2. Garantias ===== -->
+<style>.gar{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;padding:22px 18px;background:var(--cr)}.gar div{background:#fff;border-radius:12px;padding:14px;text-align:center;font-size:14px;font-weight:600}.gar b{display:block;font:800 22px Outfit;color:var(--g)}</style>
+<section class="gar">
+  <div><b>$0</b>Pagas al recibir</div>
+  <div><b>Gratis</b>Envío a toda Colombia</div>
+  <div><b>15 días</b>Garantía</div>
+  <div><b>10</b>Parches por caja</div>
+</section>
+
+<!-- ===== 3. Timeline ===== -->
+<style>.tl{display:grid;gap:0;margin-top:22px}.tl div{display:grid;grid-template-columns:44px 1fr;gap:12px;align-items:start;padding-bottom:18px;position:relative}.tl div:not(:last-child)::before{content:"";position:absolute;left:21px;top:44px;bottom:0;width:2px;background:var(--line)}.tl i{width:44px;height:44px;border-radius:44px;background:var(--g);color:#fff;display:grid;place-items:center;font:800 18px Outfit;font-style:normal}.tl b{font-family:Outfit;font-size:18px;display:block;margin-top:2px}.tl span{color:var(--mut);font-size:14px}</style>
+<section class="sec">
+  <h2>Así de fácil es tu pedido</h2>
+  <div class="tl">
+    <div><i>1</i><p style="margin:0"><b>Pides hoy</b><span>Llenas el formulario en 1 minuto.</span></p></div>
+    <div><i>2</i><p style="margin:0"><b>Lo despachamos</b><span>Te confirmamos por WhatsApp y sale tu paquete.</span></p></div>
+    <div><i>3</i><p style="margin:0"><b>Llega a tu casa</b><span>En 2 a 5 días hábiles.</span></p></div>
+    <div><i>4</i><p style="margin:0"><b>Pagas al recibir</b><span>En efectivo, sin tarjeta y sin riesgo.</span></p></div>
+  </div>
+</section>
+
+<!-- ===== 4. Problema ===== -->
+<style>.prob{background:var(--cr)}.prob img{border-radius:16px;margin:18px 0 14px}.prob ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}.prob li{background:#fff;border-radius:10px;padding:10px 12px;font-size:15px}</style>
+<section class="sec prob">
+  <h2>¿Llegas a casa y lo primero es quitarte los zapatos?</h2>
+  <img src="img/sofa-cansada.jpg" alt="Mujer cansada en el sofá sobándose los pies">
+  <ul>
+    <li>😩 Pies pesados después de un día de pie</li>
+    <li>🥿 Zapatos que aprietan hasta la noche</li>
+    <li>🛏️ Te cuesta desconectarte antes de dormir</li>
+  </ul>
+</section>
+
+<!-- ===== 5. Video ===== -->
+<section class="sec">
+  <h2>Mira el ritual en 30 segundos</h2>
+  <p class="sub">Pegas, duermes y lo retiras al despertar.</p>
+  <video src="video/kinoki-vsl-30s.mp4" poster="video/poster.jpg" controls muted playsinline loop autoplay preload="metadata" style="display:block;width:100%;aspect-ratio:9/16;border-radius:16px;margin-top:16px;background:#1f4d3a"></video>
+</section>
+
+<!-- ===== 6. Beneficios ===== -->
+<style>.ben img{border-radius:16px;margin:18px 0}.ben .grid{display:grid;gap:10px}.ben .grid div{display:grid;grid-template-columns:40px 1fr;gap:10px;align-items:center}.ben .grid i{width:40px;height:40px;border-radius:10px;background:#e6f0ea;display:grid;place-items:center;font-style:normal;font-size:20px}.ben b{font-family:Outfit;font-size:17px}.ben span{display:block;color:var(--mut);font-size:14px}</style>
+<section class="sec ben">
+  <h2>Un momento solo para ti</h2>
+  <img src="img/cama-medias.jpg" alt="Mujer relajada en la cama">
+  <div class="grid">
+    <div><i>🌙</i><p style="margin:0"><b>Ritual relajante</b><span>Una pausa de autocuidado antes de dormir.</span></p></div>
+    <div><i>🪶</i><p style="margin:0"><b>Sensación de pies livianos</b><span>Así lo describen quienes los usan al despertar.</span></p></div>
+    <div><i>⏱️</i><p style="margin:0"><b>1 minuto</b><span>Sin cremas, sin agua, sin ensuciar.</span></p></div>
+    <div><i>🎁</i><p style="margin:0"><b>Ideal para regalar</b><span>A mamá, a tu pareja o a quien trabaja de pie.</span></p></div>
+  </div>
+</section>
+
+<!-- ===== 7. Características ===== -->
+<style>.car{background:var(--g);color:#fff}.car .sub{color:#d7e7dd}.car img{border-radius:16px;margin:18px 0}.car ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.car li{background:#ffffff14;border-radius:12px;padding:12px;font-size:14px}.car li b{display:block;font:800 18px Outfit}</style>
+<section class="sec car">
+  <h2>Qué trae tu caja</h2>
+  <p class="sub">Todo listo para 5 noches de descanso.</p>
+  <img src="img/flatlay.jpg" alt="Caja abierta con 10 parches">
+  <ul>
+    <li><b>10 parches</b>1 caja = 5 noches (1 por pie)</li>
+    <li><b>Adhesivo</b>Borde que se pega firme</li>
+    <li><b>Almohadilla herbal</b>Bolsita de tela transpirable</li>
+    <li><b>Uso nocturno</b>6 a 8 horas mientras duermes</li>
+  </ul>
+</section>
+
+<!-- ===== 8. Depoimentos ===== -->
+<style>
+.dep .cards{display:grid;gap:12px;margin-top:18px}
+.dep .card{background:var(--cr);border-radius:14px;padding:16px;border:1px solid var(--line)}
+.dep .card .stars{color:#e6a800;font-size:15px;letter-spacing:1px;margin-bottom:6px}
+.dep .card p{margin:0 0 12px;font-size:15px;line-height:1.45;color:var(--ink)}
+.dep .card .who{display:flex;align-items:center;gap:10px}
+.dep .card .av{width:40px;height:40px;border-radius:50%;background:var(--g);color:#fff;display:grid;place-items:center;font:700 15px Outfit,sans-serif;flex:none}
+.dep .card .meta b{display:block;font-size:14px}
+.dep .card .meta span{font-size:12px;color:var(--mut)}
+.dep .note{font-size:13px;color:var(--mut);text-align:center;margin-top:10px}
+</style>
+<section class="sec dep">
+  <h2>Lo que dicen nuestras clientas</h2>
+  <div class="cards">
+    <div class="card">
+      <div class="stars">★★★★★</div>
+      <p>“Trabajo de pie todo el día en una tienda. Después de 3 noches con los parches, me levanté sin esa pesadez en los pies. Ya pedí la segunda caja.”</p>
+      <div class="who">
+        <div class="av">CM</div>
+        <div class="meta"><b>Carolina M.</b><span>Bogotá · Verificado</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="stars">★★★★★</div>
+      <p>“Usaba tacones casi todos los días y por la noche no aguantaba. Con Kinoki duermo mejor y al otro día siento los pies más livianos. Súper fácil de poner.”</p>
+      <div class="who">
+        <div class="av">LR</div>
+        <div class="meta"><b>Laura R.</b><span>Medellín · Verificado</span></div>
+      </div>
+    </div>
+    <div class="card">
+      <div class="stars">★★★★☆</div>
+      <p>“Pedí 2 cajas por el descuento. El adhesivo se pega bien y no se cae. Noté diferencia desde la primera semana. El pago contra entrega me dio confianza.”</p>
+      <div class="who">
+        <div class="av">AP</div>
+        <div class="meta"><b>Andrea P.</b><span>Cali · Verificado</span></div>
+      </div>
+    </div>
+  </div>
+  <p class="note">Reseñas de clientas de PiesLivianos en Colombia.</p>
+  <a class="btn" href="#pedido" style="margin-top:18px">PEDIR ANTES QUE SE ACABE<small>Solo quedan pocas cajas hoy · Envío gratis</small></a>
+</section>
+
+<!-- ===== 9. Usos ===== -->
+<style>.usos{background:var(--cr)}.usos .row{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:18px}.usos .row div{background:#fff;border-radius:12px;padding:14px 8px;text-align:center;font-size:13px;font-weight:600}.usos .row i{display:block;font-style:normal;font-size:28px;margin-bottom:6px}</style>
+<section class="sec usos">
+  <h2>Perfectos para…</h2>
+  <div class="row">
+    <div><i>👩‍⚕️</i>Quien trabaja de pie</div>
+    <div><i>👠</i>Después de tacones</div>
+    <div><i>🚶‍♀️</i>Días de mucho caminar</div>
+  </div>
+</section>
+
+<!-- ===== 10. Comparativo ===== -->
+<style>.cmp table{width:100%;border-collapse:collapse;margin-top:18px;font-size:14px}.cmp th,.cmp td{padding:11px 8px;border-bottom:1px solid var(--line);text-align:center}.cmp th:first-child,.cmp td:first-child{text-align:left}.cmp th{font-family:Outfit;font-size:15px}.cmp .us{background:#f1f7f3;color:var(--g);font-weight:700}</style>
+<section class="sec cmp">
+  <h2>Kinoki vs. ir al spa</h2>
+  <table>
+    <thead><tr><th></th><th class="us">Kinoki</th><th>Spa de pies</th></tr></thead>
+    <tbody>
+      <tr><td>Desde tu cama</td><td class="us">✔</td><td>✘</td></tr>
+      <tr><td>Mientras duermes</td><td class="us">✔</td><td>✘</td></tr>
+      <tr><td>5 noches por caja</td><td class="us">✔</td><td>1 sesión</td></tr>
+      <tr><td>Sin citas ni traslados</td><td class="us">✔</td><td>✘</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- ===== 11. Como usar ===== -->
+<style>.uso{background:var(--cr)}.uso img{border-radius:16px;margin:18px 0;background:#fff}.uso ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;counter-reset:s}.uso li{background:#fff;border-radius:12px;padding:12px;font-size:14px;counter-increment:s}.uso li::before{content:counter(s);display:grid;place-items:center;width:28px;height:28px;border-radius:28px;background:var(--g);color:#fff;font:800 14px Outfit;margin-bottom:6px}</style>
+<section class="sec uso">
+  <h2>Cómo usarlos</h2>
+  <img src="img/como-aplicar.jpg" alt="Pegando el parche en la planta del pie">
+  <ol>
+    <li>Lava y seca bien tus pies</li>
+    <li>Retira el papel del adhesivo</li>
+    <li>Pega el parche en la planta</li>
+    <li>Duerme y retíralo al despertar</li>
+  </ol>
+</section>
+
+<!-- ===== 12. Ficha técnica ===== -->
+<style>.ft dl{display:grid;grid-template-columns:auto 1fr;gap:0;margin:18px 0 0;font-size:15px}.ft dt,.ft dd{margin:0;padding:10px 4px;border-bottom:1px solid var(--line)}.ft dt{font-weight:700;padding-right:16px}.ft dd{color:var(--mut)}</style>
+<section class="sec ft">
+  <h2>Ficha técnica</h2>
+  <dl>
+    <dt>Producto</dt><dd>Parches para pies Kinoki</dd>
+    <dt>Contenido</dt><dd>10 parches por caja</dd>
+    <dt>Uso</dt><dd>1 parche por pie, de 6 a 10 horas</dd>
+    <dt>Zona</dt><dd>Planta del pie limpia y seca</dd>
+    <dt>Precaución</dt><dd>No usar sobre heridas o piel irritada</dd>
+  </dl>
+</section>
+
+<!-- ===== 13-15. Loja, garantia, pagamento ===== -->
+<style>.fix{background:var(--g);color:#fff}.fix .box{background:#ffffff14;border-radius:14px;padding:16px;margin-top:12px}.fix h3{font-size:19px;margin-bottom:4px}.fix p{margin:0;color:#d7e7dd;font-size:15px}</style>
+<section class="sec fix">
+  <h2>Compra con tranquilidad</h2>
+  <div class="box"><h3>🏠 Sobre PiesLivianos</h3><p>Somos PiesLivianos, tienda colombiana de autocuidado para tus pies. Envíos a todo el país y atención por WhatsApp antes y después de tu compra.</p></div>
+  <div class="box"><h3>🛡️ Garantía de 15 días</h3><p>Si tu pedido llega con algún defecto, te lo cambiamos sin costo.</p></div>
+  <div class="box"><h3>💵 Formas de pago</h3><p>Contra entrega en efectivo al recibir, o pago anticipado por transferencia si lo prefieres.</p></div>
+</section>
+
+<!-- ===== 16. FAQ completo ===== -->
+<section class="sec mf">
+  <h2 style="margin-bottom:10px">Preguntas frecuentes</h2>
+  <details><summary>¿Cuántas noches dura una caja?</summary><p>Trae 10 parches: usando uno en cada pie, rinde 5 noches. Con 2 cajas tienes 10 noches.</p></details>
+  <details><summary>¿Duelen o pican?</summary><p>No. Se sienten como una curita suave. Si notas irritación, retíralo y suspende el uso.</p></details>
+  <details><summary>¿Por qué el parche cambia de color?</summary><p>La almohadilla herbal se oscurece con la humedad y el calor natural del pie durante la noche.</p></details>
+  <details><summary>¿Los puedo usar todas las noches?</summary><p>Sí, como parte de tu rutina de descanso. No los uses sobre heridas ni piel irritada.</p></details>
+  <details><summary>¿Cuándo me llega?</summary><p>Entre 2 y 5 días hábiles. En ciudades principales suele llegar antes.</p></details>
+  <details><summary>¿Cómo pago?</summary><p>En efectivo al recibir el paquete. No necesitas tarjeta.</p></details>
+  <details><summary>¿Y si no me llega o llega dañado?</summary><p>Escríbenos por WhatsApp y lo solucionamos. Tienes 15 días de garantía.</p></details>
+</section>
+
+<!-- ===== Formulário de pedido ===== -->
+<style>.ped{background:var(--cr)}.ped form{display:grid;gap:10px;margin-top:16px}.ped label{font-size:14px;font-weight:600;display:grid;gap:4px}.ped input,.ped select{font:16px Inter;padding:13px;border:1.5px solid #cfc7b6;border-radius:10px;background:#fff;width:100%}.ped .tot{display:flex;justify-content:space-between;font:800 20px Outfit;padding:6px 2px}.ped .ok{display:none;background:#e6f0ea;color:var(--g);border-radius:12px;padding:14px;text-align:center;font-weight:700}</style>
+<section class="sec ped" id="pedido">
+  <h2>Haz tu pedido ahora</h2>
+  <p class="sub">⏰ Oferta de hoy · Pagas al recibir · Envío gratis</p>
+  <div style="background:#fff3f0;border:1px solid #f0c4bc;border-radius:10px;padding:10px 12px;margin-top:12px;font-size:13px;font-weight:600;color:var(--red);text-align:center">
+    🔥 Quedan <b id="stock2">17</b> cajas con descuento · Termina en <b id="cd2">00:00:00</b>
+  </div>
+  <form id="fp">
+    <label>Oferta<select id="fo"><option value="1">1 caja – $ 47.900</option><option value="2" selected>2 cajas – $ 57.900</option><option value="3">3 cajas – $ 67.900</option></select></label>
+    <label>Nombre completo<input id="fn" autocomplete="name" required></label>
+    <label>WhatsApp<input id="ft" type="tel" inputmode="tel" autocomplete="tel" required></label>
+    <label>Departamento<input id="fd" required></label>
+    <label>Ciudad<input id="fc" autocomplete="address-level2" required></label>
+    <label>Dirección completa<input id="fa" autocomplete="street-address" required></label>
+    <div class="tot"><span>Total a pagar al recibir</span><span id="tt">$ 57.900</span></div>
+    <button class="btn" type="submit">RESERVAR MI PEDIDO AHORA<small>Pagas solo cuando llegue a tu casa</small></button>
+    <div class="ok" id="ok">Vista previa: aquí se conecta el formulario de tu tienda (Releasit, EasySell o similar).</div>
+  </form>
+</section>
+
+<style>.foot{background:var(--g);color:#d7e7dd;text-align:center;font-size:12px;padding:18px}</style>
+<footer class="foot"><b style="color:#fff">PiesLivianos</b><br>Producto de bienestar y cuidado personal. No reemplaza tratamientos médicos.</footer>
+</div>
+
+<script>
+{
+const g=document.getElementById('gal'),d=document.getElementById('dots'),n=g.children.length;
+d.innerHTML=Array.from({length:n},(_,i)=>`<button aria-label="Imagen ${i+1}"></button>`).join('');
+const go=i=>g.scrollTo({left:g.clientWidth*Math.max(0,Math.min(n-1,i)),behavior:'smooth'});
+const cur=()=>Math.round(g.scrollLeft/g.clientWidth);
+const mark=()=>[...d.children].forEach((b,i)=>b.classList.toggle('on',i===cur()));
+d.querySelectorAll('button').forEach((b,i)=>b.onclick=()=>go(i));
+document.getElementById('gp').onclick=()=>go(cur()-1);
+document.getElementById('gn').onclick=()=>go(cur()+1);
+g.addEventListener('scroll',mark,{passive:true});mark();
+document.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur()+1);if(e.key==='ArrowLeft')go(cur()-1)});
+
+const add=(dt,k)=>{const x=new Date(dt);while(k>0){x.setDate(x.getDate()+1);if(x.getDay()!==0)k--}return x};
+const f=x=>x.toLocaleDateString('es-CO',{weekday:'short',day:'numeric',month:'short'});
+const t=new Date();
+document.getElementById('eta1').textContent=f(add(t,2));
+document.getElementById('eta2').textContent=f(add(t,5));
+
+const P={1:'$ 47.900',2:'$ 57.900',3:'$ 67.900'};
+const fo=document.getElementById('fo'),tt=document.getElementById('tt');
+const sync=v=>{fo.value=v;tt.textContent=P[v];const r=document.getElementById('of'+v);if(r)r.checked=true};
+document.querySelectorAll('#offers input').forEach(r=>r.addEventListener('change',()=>sync(r.value)));
+fo.addEventListener('change',()=>sync(fo.value));
+document.getElementById('fp').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block'});
+
+/* ===== Urgencia: countdown até meia-noite local ===== */
+const pad=n=>String(n).padStart(2,'0');
+const tick=()=>{
+  const now=new Date();
+  const end=new Date(now);end.setHours(23,59,59,999);
+  let ms=Math.max(0,end-now);
+  const h=Math.floor(ms/36e5);ms%=36e5;
+  const m=Math.floor(ms/6e4);ms%=6e4;
+  const s=Math.floor(ms/1e3);
+  const hh=pad(h),mm=pad(m),ss=pad(s);
+  const ch=document.getElementById('cd-h'),cm=document.getElementById('cd-m'),cs=document.getElementById('cd-s');
+  if(ch){ch.textContent=hh;cm.textContent=mm;cs.textContent=ss}
+  const cd2=document.getElementById('cd2');
+  if(cd2)cd2.textContent=hh+':'+mm+':'+ss;
+};
+tick();setInterval(tick,1000);
+
+/* ===== Urgencia: estoque e viewers dinâmicos leves ===== */
+let stock=17+Math.floor(Math.random()*5);
+const stockEls=[document.getElementById('stock'),document.getElementById('stock2')];
+stockEls.forEach(el=>{if(el)el.textContent=stock});
+setInterval(()=>{
+  if(stock>8&&Math.random()<0.35){stock--;stockEls.forEach(el=>{if(el)el.textContent=stock})}
+},45000);
+
+const viewers=document.getElementById('viewers');
+if(viewers){
+  let v=18+Math.floor(Math.random()*12);
+  viewers.textContent=v;
+  setInterval(()=>{v=Math.max(12,Math.min(42,v+(Math.random()<0.5?-1:1)*Math.ceil(Math.random()*3)));viewers.textContent=v},8000);
+}
+
+const sold=document.getElementById('sold-today');
+if(sold){
+  let n=32+Math.floor(Math.random()*15);
+  sold.textContent=n;
+  setInterval(()=>{if(Math.random()<0.4){n++;sold.textContent=n}},60000);
+}
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
