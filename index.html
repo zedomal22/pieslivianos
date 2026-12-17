@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>PiesLivianos · Parches Kinoki para pies</title>
-<meta name="claude:search" content="Landing de PiesLivianos: parches Kinoki para pies con pago contra entrega en Colombia. Galería, ofertas 1/2/3 cajas, urgencia, depoimentos y formulario COD. Estilo spa nocturno en verde bambú, crema y rojo.">
+<meta name="claude:search" content="Landing de la tienda PiesLivianos, página de producto mobile-first para vender parches Kinoki para pies con pago contra entrega en Colombia. Tiene galería deslizable, selector de ofertas de 1, 2 y 3 cajas, fecha de entrega, preguntas frecuentes y formulario de pedido. Estilo spa nocturno en verde bambú, crema y rojo. Es una landing page de dropshipping COD.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
@@ -330,7 +330,7 @@ img{display:block;width:100%;height:auto}
     <label>Dirección completa<input id="fa" autocomplete="street-address" required></label>
     <div class="tot"><span>Total a pagar al recibir</span><span id="tt">$ 57.900</span></div>
     <button class="btn" type="submit">RESERVAR MI PEDIDO AHORA<small>Pagas solo cuando llegue a tu casa</small></button>
-    <div class="ok" id="ok">Vista previa: aquí se conecta el formulario de tu tienda (Releasit, EasySell o similar).</div>
+    <div class="ok" id="ok"></div>
   </form>
 </section>
 
@@ -362,7 +362,34 @@ const fo=document.getElementById('fo'),tt=document.getElementById('tt');
 const sync=v=>{fo.value=v;tt.textContent=P[v];const r=document.getElementById('of'+v);if(r)r.checked=true};
 document.querySelectorAll('#offers input').forEach(r=>r.addEventListener('change',()=>sync(r.value)));
 fo.addEventListener('change',()=>sync(fo.value));
-document.getElementById('fp').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').style.display='block'});
+const SHEET_URL='https://script.google.com/macros/s/AKfycbzcwetYHELMXWb7__fzhkRrxRF2QjD4GzdUU1rEoNbleG0-rK4s5fT9AhbCA86ECFri4w/exec';
+const fp=document.getElementById('fp'),ok=document.getElementById('ok');
+fp.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const b=fp.querySelector('button[type=submit]');if(b.disabled)return;
+  b.disabled=true;b.style.opacity=.6;
+  const v=id=>document.getElementById(id).value.trim();
+  const nombre=v('fn'), ciudad=v('fc'), tel=v('ft');
+  const data=new URLSearchParams({
+    oferta:fo.options[fo.selectedIndex].text.split(' – ')[0],
+    total:P[fo.value],
+    nombre:nombre,
+    whatsapp:tel,
+    departamento:v('fd'),
+    ciudad:ciudad,
+    direccion:v('fa'),
+    origen:location.href
+  });
+  try{
+    await fetch(SHEET_URL,{method:'POST',mode:'no-cors',body:data});
+    const params=new URLSearchParams({nombre,oferta:fo.value,ciudad,tel});
+    location.href='gracias.html?'+params.toString();
+  }catch(err){
+    ok.textContent='No pudimos enviar tu pedido. Revisa tu conexión e inténtalo de nuevo.';
+    ok.style.display='block';
+    b.disabled=false;b.style.opacity=1;
+  }
+});
 
 /* ===== Urgencia: countdown até meia-noite local ===== */
 const pad=n=>String(n).padStart(2,'0');
@@ -381,7 +408,6 @@ const tick=()=>{
 };
 tick();setInterval(tick,1000);
 
-/* ===== Urgencia: estoque e viewers dinâmicos leves ===== */
 let stock=17+Math.floor(Math.random()*5);
 const stockEls=[document.getElementById('stock'),document.getElementById('stock2')];
 stockEls.forEach(el=>{if(el)el.textContent=stock});
@@ -391,17 +417,18 @@ setInterval(()=>{
 
 const viewers=document.getElementById('viewers');
 if(viewers){
-  let v=18+Math.floor(Math.random()*12);
-  viewers.textContent=v;
-  setInterval(()=>{v=Math.max(12,Math.min(42,v+(Math.random()<0.5?-1:1)*Math.ceil(Math.random()*3)));viewers.textContent=v},8000);
+  let vv=18+Math.floor(Math.random()*12);
+  viewers.textContent=vv;
+  setInterval(()=>{vv=Math.max(12,Math.min(42,vv+(Math.random()<0.5?-1:1)*Math.ceil(Math.random()*3)));viewers.textContent=vv},8000);
 }
 
 const sold=document.getElementById('sold-today');
 if(sold){
-  let n=32+Math.floor(Math.random()*15);
-  sold.textContent=n;
-  setInterval(()=>{if(Math.random()<0.4){n++;sold.textContent=n}},60000);
+  let sn=32+Math.floor(Math.random()*15);
+  sold.textContent=sn;
+  setInterval(()=>{if(Math.random()<0.4){sn++;sold.textContent=sn}},60000);
 }
+
 }
 </script>
 <script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>

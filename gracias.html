@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>¡Pedido recibido! · PiesLivianos</title>
+<!-- Aquí puedes pegar después la etiqueta de Google (gtag / GTM / Ads) -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--g:#1f4d3a;--g2:#2f6b4f;--cr:#f6f1e7;--ink:#1d1b18;--mut:#5c5a55;--red:#c41e2a;--line:#e4ddcf;--w:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#e9e4da;color:var(--ink);font:16px/1.5 Inter,system-ui,sans-serif}
+.pg{max-width:480px;margin:0 auto;background:var(--w);min-height:100vh;display:flex;flex-direction:column}
+.bar{background:var(--g);color:#fff;font-size:13px;font-weight:600;text-align:center;padding:9px 10px}
+h1,h2{font-family:Outfit,Inter,sans-serif;line-height:1.1;margin:0}
+.main{padding:40px 22px 28px;flex:1;text-align:center}
+.check{width:78px;height:78px;border-radius:50%;background:#e6f0ea;display:grid;place-items:center;margin:0 auto 18px}
+.check svg{width:40px;height:40px;stroke:var(--g);fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+h1{font-size:30px;color:var(--g);margin-bottom:10px}
+.lead{color:var(--mut);font-size:16px;margin:0 0 22px}
+.card{background:var(--cr);border-radius:16px;padding:18px 16px;text-align:left;margin:0 0 16px;border:1px solid var(--line)}
+.card h2{font-size:17px;margin-bottom:8px}
+.card p{margin:0;color:var(--mut);font-size:15px}
+.card ol{margin:10px 0 0;padding-left:18px;color:var(--ink);font-size:15px}
+.card li{margin:6px 0}
+.pill{display:inline-block;background:#e6f0ea;color:var(--g);font:700 13px Outfit,sans-serif;padding:6px 12px;border-radius:20px;margin-bottom:14px}
+.wa{display:block;width:100%;border:0;border-radius:12px;background:var(--g);color:#fff;font:800 17px Outfit,sans-serif;padding:15px 12px;text-align:center;text-decoration:none;margin-top:8px}
+.wa small{display:block;font:600 12px Inter,sans-serif;opacity:.9;margin-top:2px}
+.home{display:block;margin-top:14px;color:var(--mut);font-size:14px;text-decoration:none}
+.foot{background:var(--g);color:#d7e7dd;text-align:center;font-size:12px;padding:18px}
+.foot b{color:#fff}
+</style>
+</head>
+<body>
+<div class="pg">
+  <div class="bar">PiesLivianos · Pago contra entrega · Envío gratis</div>
+
+  <div class="main">
+    <div class="check" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
+    </div>
+    <div class="pill">Pedido recibido</div>
+    <h1>¡Gracias por tu compra!</h1>
+    <p class="lead" id="msg">Recibimos tu pedido. En breve un asesor de <b>PiesLivianos</b> te escribirá por WhatsApp para confirmar los datos de envío.</p>
+
+    <div class="card">
+      <h2>¿Qué sigue?</h2>
+      <ol>
+        <li>Un asesor te contacta por WhatsApp (usualmente en minutos).</li>
+        <li>Confirmas tu dirección y la oferta que elegiste.</li>
+        <li>Despachamos tu pedido. <b>Pagas solo cuando lo recibas</b> en casa.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>Pago contra entrega (COD)</h2>
+      <p>No necesitas pagar ahora ni dar tarjeta. El valor se cancela en efectivo al momento de la entrega.</p>
+    </div>
+
+    <div class="card" id="resumen" style="display:none">
+      <h2>Resumen de tu pedido</h2>
+      <p id="resumen-txt"></p>
+    </div>
+
+    <a class="wa" id="wa-link" href="https://wa.me/" target="_blank" rel="noopener">Escribir por WhatsApp<small>Si quieres, avísanos que ya pediste</small></a>
+    <a class="home" href="index.html">← Volver a la tienda</a>
+  </div>
+
+  <footer class="foot"><b>PiesLivianos</b><br>Producto de bienestar y cuidado personal. No reemplaza tratamientos médicos.</footer>
+</div>
+
+<script>
+{
+  const q = new URLSearchParams(location.search);
+  const nombre = (q.get('nombre') || '').trim();
+  const oferta = q.get('oferta') || '';
+  const ciudad = (q.get('ciudad') || '').trim();
+  const tel = (q.get('tel') || '').trim();
+
+  const precios = { '1': '1 caja · $ 47.900', '2': '2 cajas · $ 57.900', '3': '3 cajas · $ 67.900' };
+  const msg = document.getElementById('msg');
+  if (nombre) {
+    msg.innerHTML = `¡Gracias, <b>${nombre.split(' ')[0]}</b>! Recibimos tu pedido. En breve un asesor de <b>PiesLivianos</b> te escribirá por WhatsApp para confirmar los datos de envío.`;
+  }
+
+  const box = document.getElementById('resumen');
+  const txt = document.getElementById('resumen-txt');
+  const parts = [];
+  if (oferta && precios[oferta]) parts.push(precios[oferta]);
+  if (ciudad) parts.push('Ciudad: ' + ciudad);
+  if (parts.length) {
+    txt.textContent = parts.join(' · ');
+    box.style.display = 'block';
+  }
+
+  /* WhatsApp: pon aquí tu número real, solo dígitos con código de país (ej. 57300xxxxxxx) */
+  const WA_NUMERO = '';
+  const wa = document.getElementById('wa-link');
+  if (WA_NUMERO) {
+    const texto = encodeURIComponent(
+      'Hola PiesLivianos, acabo de hacer un pedido en la web.' +
+      (nombre ? ' Soy ' + nombre + '.' : '') +
+      (oferta && precios[oferta] ? ' Elegí: ' + precios[oferta] + '.' : '') +
+      (ciudad ? ' Ciudad: ' + ciudad + '.' : '')
+    );
+    wa.href = 'https://wa.me/' + WA_NUMERO + '?text=' + texto;
+  } else {
+    wa.style.display = 'none';
+  }
+}
+</script>
+</body>
+</html>
