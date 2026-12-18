@@ -3,12 +3,16 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>¡Pedido recibido! · PiesLivianos</title>
-<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-PW44H586"></script>
+<title>🎄 ¡Pedido recibido! · PiesLivianos</title>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18642625539"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('config', 'AW-18642625539');
+</script>
+<script>
+  gtag('event', 'conversion', {'send_to': 'AW-18642625539/xrN7CL6xvM8dEIPIv7lF'});
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -39,14 +43,14 @@ h1{font-size:30px;color:var(--g);margin-bottom:10px}
 </head>
 <body>
 <div class="pg">
-  <div class="bar">PiesLivianos · Pago contra entrega · Envío gratis</div>
+  <div class="bar">🎄 PiesLivianos · Pago contra entrega · Envío gratis</div>
 
   <div class="main">
     <div class="check" aria-hidden="true">
       <svg viewBox="0 0 24 24"><path d="M5 13l4 4L19 7"/></svg>
     </div>
-    <div class="pill">Pedido recibido</div>
-    <h1>¡Gracias por tu compra!</h1>
+    <div class="pill">🎁 Pedido de Navidad recibido</div>
+    <h1>¡Gracias por tu compra y feliz Navidad! 🎄</h1>
     <p class="lead" id="msg">Recibimos tu pedido. En breve un asesor de <b>PiesLivianos</b> te escribirá por WhatsApp para confirmar los datos de envío.</p>
 
     <div class="card">
@@ -72,7 +76,7 @@ h1{font-size:30px;color:var(--g);margin-bottom:10px}
     <a class="home" href="index.html">← Volver a la tienda</a>
   </div>
 
-  <footer class="foot"><b>PiesLivianos</b><br>Producto de bienestar y cuidado personal. No reemplaza tratamientos médicos.</footer>
+  <footer class="foot"><b>PiesLivianos · ¡Feliz Navidad! 🎄</b><br>Producto de bienestar y cuidado personal. No reemplaza tratamientos médicos.</footer>
 </div>
 
 <script>
@@ -83,7 +87,7 @@ h1{font-size:30px;color:var(--g);margin-bottom:10px}
   const ciudad = (q.get('ciudad') || '').trim();
   const tel = (q.get('tel') || '').trim();
 
-  const precios = { '1': '1 caja · $ 47.900', '2': '2 cajas · $ 57.900', '3': '3 cajas · $ 67.900' };
+  const precios = { '1': '1 caja · $ 12.000', '2': '2 cajas · $ 19.000', '3': '3 cajas · $ 27.000' };
   const msg = document.getElementById('msg');
   if (nombre) {
     msg.innerHTML = `¡Gracias, <b>${nombre.split(' ')[0]}</b>! Recibimos tu pedido. En breve un asesor de <b>PiesLivianos</b> te escribirá por WhatsApp para confirmar los datos de envío.`;

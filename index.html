@@ -1,15 +1,16 @@
 <!DOCTYPE html>
 <html lang="es-CO">
 <head>
-<script async src="https://www.googletagmanager.com/gtag/js?id=GTM-PW44H586"></script>
+<script async src="https://www.googletagmanager.com/gtag/js?id=AW-18642625539"></script>
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
   gtag('js', new Date());
+  gtag('config', 'AW-18642625539');
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PiesLivianos · Parches Kinoki para pies</title>
+<title>🎄 Promo Navidad · Parches Kinoki para pies · PiesLivianos</title>
 <meta name="claude:search" content="Landing de la tienda PiesLivianos, página de producto mobile-first para vender parches Kinoki para pies con pago contra entrega en Colombia. Tiene galería deslizable, selector de ofertas de 1, 2 y 3 cajas, fecha de entrega, preguntas frecuentes y formulario de pedido. Estilo spa nocturno en verde bambú, crema y rojo. Es una landing page de dropshipping COD.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -29,6 +30,35 @@ img{display:block;width:100%;height:auto}
 .ph{background:var(--cr);border:2px dashed #c9bfa9;border-radius:14px;color:var(--mut);display:grid;place-items:center;text-align:center;padding:20px;font-size:14px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+
+<style>
+/* ===== Tema Navidad ===== */
+:root{--gold:#f0b429;--xred:#b3202b}
+.garland{height:14px;background:
+radial-gradient(circle at 10px 6px,#c41e2a 4px,transparent 5px) 0 0/40px 14px,
+radial-gradient(circle at 30px 6px,#f0b429 4px,transparent 5px) 0 0/40px 14px,
+linear-gradient(#1f4d3a,#1f4d3a) 0 0/100% 2px no-repeat;background-color:#fff}
+.xbar{background:linear-gradient(90deg,#8e121b,#c41e2a 50%,#8e121b);color:#fff;text-align:center;padding:11px 12px;font:800 15px Outfit,sans-serif;letter-spacing:.02em}
+.xbar small{display:block;font:600 12px Inter,sans-serif;opacity:.95;margin-top:2px}
+.xpromo{background:linear-gradient(160deg,#16392b,#1f4d3a);color:#fff;text-align:center;padding:30px 18px;position:relative;overflow:hidden}
+.xpromo h2{font-size:30px;color:#fff}
+.xpromo .sub{color:#d7e7dd}
+.xpromo .gold{color:var(--gold)}
+.xgifts{display:grid;gap:10px;margin:18px 0 0;text-align:left}
+.xgifts div{display:grid;grid-template-columns:46px 1fr;gap:12px;align-items:center;background:#ffffff14;border:1px solid #ffffff26;border-radius:14px;padding:12px}
+.xgifts i{font-style:normal;font-size:30px;text-align:center}
+.xgifts b{font:800 17px Outfit;display:block}
+.xgifts span{font-size:14px;color:#d7e7dd}
+.xbox{margin-top:18px;background:#fff;color:var(--ink);border-radius:16px;padding:16px;text-align:center;border:2px dashed var(--gold)}
+.xbox b{font:800 20px Outfit;color:var(--xred);display:block}
+.xbox p{margin:6px 0 0;font-size:14px;color:var(--mut)}
+.xbox .btn{margin-top:14px}
+.xmas-pill{display:inline-block;background:var(--gold);color:#4a2f00;font:800 12px Outfit;padding:4px 12px;border-radius:20px;letter-spacing:.06em;margin-bottom:10px}
+.snow{position:fixed;inset:0 0 auto 50%;transform:translateX(-50%);width:100%;max-width:480px;height:100vh;pointer-events:none;overflow:hidden;z-index:50}
+.snow i{position:absolute;top:-12px;color:#fff;text-shadow:0 0 3px #0006;animation:fall linear infinite;font-style:normal;opacity:.9}
+@keyframes fall{to{transform:translateY(110vh) translateX(24px) rotate(240deg)}}
+
+</style>
 </head>
 <body>
 <div class="pg">
@@ -40,8 +70,11 @@ img{display:block;width:100%;height:auto}
 .ubar .clock{display:inline-flex;gap:4px;align-items:center}
 .ubar .clock b{background:#fff;color:var(--red);border-radius:5px;padding:2px 6px;font:800 14px Outfit,sans-serif;min-width:28px;display:inline-block}
 </style>
-<div class="bar">PiesLivianos · Envío GRATIS a toda Colombia · Pagas al recibir</div>
-<div class="ubar">🔥 Oferta de hoy termina en <span class="clock" id="countdown"><b id="cd-h">00</b>:<b id="cd-m">00</b>:<b id="cd-s">00</b></span></div>
+<div class="snow" id="snow" aria-hidden="true"></div>
+<div class="bar">🎄 PiesLivianos · Envío GRATIS a toda Colombia · Pagas al recibir</div>
+<div class="xbar">🎁 PROMO DE NAVIDAD · Regala descanso<small>Empaque de regalo GRATIS en todos los pedidos</small></div>
+<div class="garland"></div>
+<div class="ubar">🎅 Promo de Navidad termina en <span class="clock" id="countdown"><b id="cd-h">00</b>:<b id="cd-m">00</b>:<b id="cd-s">00</b></span></div>
 
 <!-- ===== Bloco do produto ===== -->
 <style>
@@ -96,15 +129,15 @@ img{display:block;width:100%;height:auto}
 <div class="pb">
   <p style="margin:0 0 6px;font:700 13px Outfit,sans-serif;color:var(--g);letter-spacing:.04em;text-transform:uppercase">PiesLivianos</p>
   <h1>Parches Kinoki para pies</h1>
-  <p class="lead">Pégalos antes de dormir y regálale a tus pies un descanso de spa en casa.</p>
+  <p class="lead">Pégalos antes de dormir y regálale a tus pies un descanso de spa en casa. <b>Este diciembre, regala (o regálate) descanso.</b></p>
 
   <div class="offers" id="offers">
-    <label class="of"><input type="radio" name="of" id="of1" value="1"><div><b>1 caja</b><span>10 parches · 5 noches</span></div><div class="pr"><b>$ 47.900</b></div></label>
-    <label class="of"><span class="tag">MÁS VENDIDO</span><input type="radio" name="of" id="of2" value="2" checked><div><b>2 cajas</b><span>20 parches · ahorras $ 37.900</span></div><div class="pr"><s>$ 95.800</s><b>$ 57.900</b></div></label>
-    <label class="of"><span class="tag">MEJOR PRECIO</span><input type="radio" name="of" id="of3" value="3"><div><b>3 cajas</b><span>30 parches · para compartir</span></div><div class="pr"><s>$ 143.700</s><b>$ 67.900</b></div></label>
+    <label class="of"><input type="radio" name="of" id="of1" value="1"><div><b>1 caja</b><span>10 parches · 5 noches</span></div><div class="pr"><b>$ 12.000</b></div></label>
+    <label class="of"><span class="tag">MÁS VENDIDO</span><input type="radio" name="of" id="of2" value="2" checked><div><b>2 cajas</b><span>20 parches · ahorras $ 5.000 · 🎁 regalo</span></div><div class="pr"><s>$ 24.000</s><b>$ 19.000</b></div></label>
+    <label class="of"><span class="tag">🎄 REGALO PERFECTO</span><input type="radio" name="of" id="of3" value="3"><div><b>3 cajas</b><span>30 parches · para compartir</span></div><div class="pr"><s>$ 36.000</s><b>$ 27.000</b></div></label>
   </div>
 
-  <a class="btn" href="#pedido">QUIERO MIS PARCHES HOY<small>Oferta por tiempo limitado · Pagas al recibir</small></a>
+  <a class="btn" href="#pedido">QUIERO MI PROMO DE NAVIDAD 🎁<small>Empaque de regalo gratis · Pagas al recibir</small></a>
 
   <div class="urg-row" style="display:flex;gap:8px;margin:12px 0 0;font-size:13px;font-weight:600;flex-wrap:wrap">
     <span style="background:#fff3f0;color:var(--red);border-radius:8px;padding:6px 10px">⚠️ Solo quedan <b id="stock">17</b> cajas hoy</span>
@@ -243,7 +276,7 @@ img{display:block;width:100%;height:auto}
     </div>
   </div>
   <p class="note">Reseñas de clientas de PiesLivianos en Colombia.</p>
-  <a class="btn" href="#pedido" style="margin-top:18px">PEDIR ANTES QUE SE ACABE<small>Solo quedan pocas cajas hoy · Envío gratis</small></a>
+  <a class="btn" href="#pedido" style="margin-top:18px">PEDIR MI PROMO DE NAVIDAD 🎄<small>Pocas cajas · Envío y empaque de regalo gratis</small></a>
 </section>
 
 <!-- ===== 9. Usos ===== -->
@@ -298,6 +331,23 @@ img{display:block;width:100%;height:auto}
   </dl>
 </section>
 
+<!-- ===== Navidad: regala descanso ===== -->
+<section class="xpromo">
+  <span class="xmas-pill">🎄 PROMO DE NAVIDAD</span>
+  <h2>Regala <span class="gold">descanso</span> esta Navidad</h2>
+  <p class="sub">El detalle que sí van a usar. Lo recibes en casa y pagas al recibir.</p>
+  <div class="xgifts">
+    <div><i>👩‍👧</i><p style="margin:0"><b>Para mamá</b><span>Ella cuida de todos, regálale una noche de spa.</span></p></div>
+    <div><i>💑</i><p style="margin:0"><b>Para tu pareja</b><span>Un detalle práctico y cariñoso para quien trabaja de pie.</span></p></div>
+    <div><i>👭</i><p style="margin:0"><b>Para tu amiga</b><span>Con 3 cajas: una para ti y dos para regalar.</span></p></div>
+  </div>
+  <div class="xbox">
+    <b>🎁 Empaque de regalo GRATIS</b>
+    <p>Elige 3 cajas por solo <b style="display:inline;font-size:inherit">$ 27.000</b> y comparte la Navidad. Envío gratis a toda Colombia.</p>
+    <a class="btn" href="#pedido">QUIERO REGALAR 🎄<small>Pagas al recibir · Garantía 15 días</small></a>
+  </div>
+</section>
+
 <!-- ===== 13-15. Loja, garantia, pagamento ===== -->
 <style>.fix{background:var(--g);color:#fff}.fix .box{background:#ffffff14;border-radius:14px;padding:16px;margin-top:12px}.fix h3{font-size:19px;margin-bottom:4px}.fix p{margin:0;color:#d7e7dd;font-size:15px}</style>
 <section class="sec fix">
@@ -322,26 +372,26 @@ img{display:block;width:100%;height:auto}
 <!-- ===== Formulário de pedido ===== -->
 <style>.ped{background:var(--cr)}.ped form{display:grid;gap:10px;margin-top:16px}.ped label{font-size:14px;font-weight:600;display:grid;gap:4px}.ped input,.ped select{font:16px Inter;padding:13px;border:1.5px solid #cfc7b6;border-radius:10px;background:#fff;width:100%}.ped .tot{display:flex;justify-content:space-between;font:800 20px Outfit;padding:6px 2px}.ped .ok{display:none;background:#e6f0ea;color:var(--g);border-radius:12px;padding:14px;text-align:center;font-weight:700}</style>
 <section class="sec ped" id="pedido">
-  <h2>Haz tu pedido ahora</h2>
-  <p class="sub">⏰ Oferta de hoy · Pagas al recibir · Envío gratis</p>
+  <h2>Haz tu pedido de Navidad 🎄</h2>
+  <p class="sub">🎁 Empaque de regalo gratis · Pagas al recibir · Envío gratis</p>
   <div style="background:#fff3f0;border:1px solid #f0c4bc;border-radius:10px;padding:10px 12px;margin-top:12px;font-size:13px;font-weight:600;color:var(--red);text-align:center">
-    🔥 Quedan <b id="stock2">17</b> cajas con descuento · Termina en <b id="cd2">00:00:00</b>
+    🎅 Quedan <b id="stock2">17</b> cajas con la promo · Termina en <b id="cd2">00:00:00</b>
   </div>
   <form id="fp">
-    <label>Oferta<select id="fo"><option value="1">1 caja – $ 47.900</option><option value="2" selected>2 cajas – $ 57.900</option><option value="3">3 cajas – $ 67.900</option></select></label>
+    <label>Oferta<select id="fo"><option value="1">1 caja – $ 12.000</option><option value="2" selected>2 cajas – $ 19.000</option><option value="3">3 cajas – $ 27.000</option></select></label>
     <label>Nombre completo<input id="fn" autocomplete="name" required></label>
     <label>WhatsApp<input id="ft" type="tel" inputmode="tel" autocomplete="tel" required></label>
     <label>Departamento<input id="fd" required></label>
     <label>Ciudad<input id="fc" autocomplete="address-level2" required></label>
     <label>Dirección completa<input id="fa" autocomplete="street-address" required></label>
-    <div class="tot"><span>Total a pagar al recibir</span><span id="tt">$ 57.900</span></div>
-    <button class="btn" type="submit">RESERVAR MI PEDIDO AHORA<small>Pagas solo cuando llegue a tu casa</small></button>
+    <div class="tot"><span>Total a pagar al recibir</span><span id="tt">$ 19.000</span></div>
+    <button class="btn" type="submit">RESERVAR MI PROMO DE NAVIDAD<small>Pagas solo cuando llegue a tu casa</small></button>
     <div class="ok" id="ok"></div>
   </form>
 </section>
 
 <style>.foot{background:var(--g);color:#d7e7dd;text-align:center;font-size:12px;padding:18px}</style>
-<footer class="foot"><b style="color:#fff">PiesLivianos</b><br>Producto de bienestar y cuidado personal. No reemplaza tratamientos médicos.</footer>
+<footer class="foot"><b style="color:#fff">🎄 PiesLivianos · ¡Feliz Navidad!</b><br>Producto de bienestar y cuidado personal. No reemplaza tratamientos médicos.</footer>
 </div>
 
 <script>
@@ -363,7 +413,7 @@ const t=new Date();
 document.getElementById('eta1').textContent=f(add(t,2));
 document.getElementById('eta2').textContent=f(add(t,5));
 
-const P={1:'$ 47.900',2:'$ 57.900',3:'$ 67.900'};
+const P={1:'$ 12.000',2:'$ 19.000',3:'$ 27.000'};
 const fo=document.getElementById('fo'),tt=document.getElementById('tt');
 const sync=v=>{fo.value=v;tt.textContent=P[v];const r=document.getElementById('of'+v);if(r)r.checked=true};
 document.querySelectorAll('#offers input').forEach(r=>r.addEventListener('change',()=>sync(r.value)));
@@ -397,11 +447,17 @@ fp.addEventListener('submit',async e=>{
   }
 });
 
-/* ===== Urgencia: countdown até meia-noite local ===== */
+/* ===== Nieve ===== */
+{const sn=document.getElementById('snow');if(sn&&!matchMedia('(prefers-reduced-motion:reduce)').matches){
+for(let i=0;i<22;i++){const f=document.createElement('i');f.textContent=Math.random()<.7?'❄':'✦';
+f.style.left=Math.random()*100+'%';f.style.fontSize=(8+Math.random()*10)+'px';
+f.style.animationDuration=(7+Math.random()*9)+'s';f.style.animationDelay=(-Math.random()*12)+'s';sn.appendChild(f)}}}
+/* ===== Urgencia: countdown até 24/12 ===== */
 const pad=n=>String(n).padStart(2,'0');
 const tick=()=>{
   const now=new Date();
-  const end=new Date(now);end.setHours(23,59,59,999);
+  let end=new Date(now.getFullYear(),11,24,23,59,59,999);
+  if(end<now){end=new Date(now);end.setHours(23,59,59,999)}
   let ms=Math.max(0,end-now);
   const h=Math.floor(ms/36e5);ms%=36e5;
   const m=Math.floor(ms/6e4);ms%=6e4;
