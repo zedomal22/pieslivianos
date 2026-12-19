@@ -387,7 +387,7 @@ linear-gradient(#1f4d3a,#1f4d3a) 0 0/100% 2px no-repeat;background-color:#fff}
 </section>
 
 <!-- ===== Formulário de pedido ===== -->
-<style>.ped{background:var(--cr)}.ped form{display:grid;gap:10px;margin-top:16px}.ped label{font-size:14px;font-weight:600;display:grid;gap:4px}.ped input,.ped select{font:16px Inter;padding:13px;border:1.5px solid #cfc7b6;border-radius:10px;background:#fff;width:100%}.ped .tot{display:flex;justify-content:space-between;font:800 20px Outfit;padding:6px 2px}.ped .ok{display:none;background:#e6f0ea;color:var(--g);border-radius:12px;padding:14px;text-align:center;font-weight:700}</style>
+<style>.ped{background:var(--cr)}.ped form{display:grid;gap:10px;margin-top:16px}.ped label{font-size:14px;font-weight:600;display:grid;gap:4px}.ped input,.ped select{font:16px Inter;padding:13px;border:1.5px solid #cfc7b6;border-radius:10px;background:#fff;width:100%}.ped .tot{display:flex;justify-content:space-between;font:800 20px Outfit;padding:6px 2px}.ped .two{display:grid;grid-template-columns:1fr 1fr;gap:10px}.ped .chk{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13px;color:var(--mut)}.ped .chk input{width:20px;height:20px;flex:none;accent-color:var(--g);margin-top:1px}.ped input:user-invalid,.ped select:user-invalid{border-color:var(--red)}.ped .ok{display:none;background:#e6f0ea;color:var(--g);border-radius:12px;padding:14px;text-align:center;font-weight:700}</style>
 <section class="sec ped" id="pedido">
   <h2>Haz tu pedido de Navidad 🎄</h2>
   <p class="sub">🎁 Empaque de regalo gratis · Pagas al recibir · Envío gratis</p>
@@ -396,11 +396,17 @@ linear-gradient(#1f4d3a,#1f4d3a) 0 0/100% 2px no-repeat;background-color:#fff}
   </div>
   <form id="fp">
     <label>Oferta<select id="fo"><option value="1">1 caja – $ 38.000</option><option value="2" selected>2 cajas – $ 47.900</option><option value="3">3 cajas – $ 53.900</option><option value="4">4 cajas – $ 57.900</option><option value="5">5 cajas – $ 67.900</option><option value="6">6 cajas – $ 72.900</option><option value="10">10 cajas – $ 97.900</option><option value="12">12 cajas – $ 107.900</option></select></label>
-    <label>Nombre completo<input id="fn" autocomplete="name" required></label>
-    <label>WhatsApp<input id="ft" type="tel" inputmode="tel" autocomplete="tel" required pattern="[0-9 +()\-]{7,16}" title="Escribe tu número de WhatsApp (solo números)" placeholder="Ej: 300 123 4567"></label>
-    <label>Departamento<input id="fd" required></label>
-    <label>Ciudad<input id="fc" autocomplete="address-level2" required></label>
-    <label>Dirección completa<input id="fa" autocomplete="street-address" required></label>
+    <div class="two">
+      <label>Nombre<input id="fn" autocomplete="given-name" placeholder="Ej: Carlos" required></label>
+      <label>Apellido<input id="fl" autocomplete="family-name" placeholder="Ej: López" required></label>
+    </div>
+    <label>WhatsApp<input id="ft" type="tel" inputmode="numeric" autocomplete="tel-national" placeholder="Ej: 300 123 4567" required></label>
+    <label>Departamento<select id="fd" autocomplete="address-level1" required><option value="" disabled selected>Selecciona tu departamento</option><option>Antioquia</option><option>Arauca</option><option>Atlántico</option><option>Bogotá D.C.</option><option>Bolívar</option><option>Boyacá</option><option>Caldas</option><option>Caquetá</option><option>Casanare</option><option>Cauca</option><option>Cesar</option><option>Córdoba</option><option>Cundinamarca</option><option>Guaviare</option><option>Huila</option><option>La Guajira</option><option>Magdalena</option><option>Meta</option><option>Nariño</option><option>Norte de Santander</option><option>Putumayo</option><option>Quindío</option><option>Risaralda</option><option>Santander</option><option>Sucre</option><option>Tolima</option><option>Valle del Cauca</option></select></label>
+    <label>Ciudad o municipio<input id="fc" autocomplete="address-level2" placeholder="Ej: Medellín" required></label>
+    <label>Dirección<input id="fa" autocomplete="address-line1" placeholder="Ej: Calle 4 # 9-17" required></label>
+    <label>Barrio<input id="fb" placeholder="Ej: Barrio Olaya" required></label>
+    <label>Torre, apto o referencia <span style="font-weight:400;color:var(--mut)">(opcional)</span><input id="fx" autocomplete="address-line2" placeholder="Ej: Torre 3 Apto 322, frente al parque"></label>
+    <label class="chk"><input type="checkbox" id="fk" required><span>Confirmo que revisé mi dirección y está completa. Así evitamos retrasos en la entrega.</span></label>
     <div class="tot"><span>Total a pagar al recibir</span><span id="tt">$ 47.900</span></div>
     <button class="btn" type="submit">RESERVAR MI PROMO DE NAVIDAD<small>Pagas solo cuando llegue a tu casa</small></button>
     <div class="ok" id="ok"></div>
@@ -453,15 +459,27 @@ fp.addEventListener('submit',async e=>{
   const b=fp.querySelector('button[type=submit]');if(b.disabled)return;
   b.disabled=true;b.style.opacity=.6;
   const v=id=>document.getElementById(id).value.trim();
-  const nombre=v('fn'), ciudad=v('fc'), tel=v('ft');
+  let tel=v('ft').replace(/\D/g,'');
+  if(tel.length===12&&tel.startsWith('57'))tel=tel.slice(2);
+  const ft=document.getElementById('ft');
+  if(!/^3\d{9}$/.test(tel)){
+    ft.setCustomValidity('Escribe tu celular de 10 dígitos (empieza por 3). Ej: 3001234567');
+    ft.reportValidity();ft.addEventListener('input',()=>ft.setCustomValidity(''),{once:true});
+    b.disabled=false;b.style.opacity=1;return;
+  }
+  const nombre=v('fn'),apellido=v('fl'),ciudad=v('fc'),barrio=v('fb'),compl=v('fx'),calle=v('fa');
+  const dirFull=[calle,'Barrio '+barrio,compl].filter(Boolean).join(' · ');
   const data=new URLSearchParams({
     oferta:fo.options[fo.selectedIndex].text.split(' – ')[0],
     total:P[fo.value],
-    nombre:nombre,
+    nombre:nombre+' '+apellido,
+    apellido:apellido,
     whatsapp:tel,
     departamento:v('fd'),
     ciudad:ciudad,
-    direccion:v('fa'),
+    direccion:dirFull,
+    barrio:barrio,
+    complemento:compl,
     origen:location.href
   });
   try{
