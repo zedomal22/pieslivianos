@@ -21,7 +21,12 @@
 </script>
 <!-- Fim TikTok Pixel - Base -->
 <script>
-  gtag('event', 'conversion', {'send_to': 'AW-18642625539/xrN7CL6xvM8dEIPIv7lF'});
+  /* Conversión Google Ads: una sola vez por pedido (evita duplicados al recargar la página) */
+  (function () {
+    var key = 'gads_conv_' + location.search;
+    try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, '1'); } catch (e) {}
+    gtag('event', 'conversion', {'send_to': 'AW-18642625539/xrN7CL6xvM8dEIPIv7lF'});
+  })();
 </script>
 <script>
   /* TikTok: Purchase con el valor del paquete elegido (se envía una sola vez por pedido) */
