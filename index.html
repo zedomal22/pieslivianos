@@ -8,6 +8,15 @@
   gtag('js', new Date());
   gtag('config', 'AW-18642625539');
 </script>
+<!-- TikTok Pixel - Base -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var i="https://analytics.tiktok.com/i18n/pixel/events.js";ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=i,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=i+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+  ttq.load('DC3T7AJC77U2HLQ2D7VG');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+<!-- Fim TikTok Pixel - Base -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>🎄 Promo Navidad · Parches Kinoki para pies · PiesLivianos</title>
@@ -71,7 +80,7 @@ linear-gradient(#1f4d3a,#1f4d3a) 0 0/100% 2px no-repeat;background-color:#fff}
 .ubar .clock b{background:#fff;color:var(--red);border-radius:5px;padding:2px 6px;font:800 14px Outfit,sans-serif;min-width:28px;display:inline-block}
 </style>
 <div class="snow" id="snow" aria-hidden="true"></div>
-<div class="bar">🎄 PiesLivianos · Envío GRATIS a toda Colombia · Pagas al recibir</div>
+<div class="bar">🎄 PiesLivianos · ENVÍO GRATIS · PAGA EN CASA al recibir</div>
 <div class="xbar">🎁 PROMO DE NAVIDAD · Regala descanso<small>Empaque de regalo GRATIS en todos los pedidos</small></div>
 <div class="garland"></div>
 <div class="ubar">🎅 Promo de Navidad termina en <span class="clock" id="countdown"><b id="cd-h">00</b>:<b id="cd-m">00</b>:<b id="cd-s">00</b></span></div>
@@ -95,7 +104,8 @@ linear-gradient(#1f4d3a,#1f4d3a) 0 0/100% 2px no-repeat;background-color:#fff}
 .of input{width:20px;height:20px;accent-color:var(--g);flex:none}
 .of b{font-family:Outfit;font-size:17px;display:block}
 .of span{font-size:13px;color:var(--mut)}
-.of .pr{margin-left:auto;text-align:right}
+.of .pr{margin-left:auto;text-align:right;white-space:nowrap}
+.of .tag{color:#fff;font-size:11px}
 .of .pr b{font-size:19px}
 .of .pr s{font-size:13px;color:#999}
 .of:has(input:checked){border-color:var(--g);background:#f1f7f3}
@@ -114,12 +124,12 @@ linear-gradient(#1f4d3a,#1f4d3a) 0 0/100% 2px no-repeat;background-color:#fff}
 <div class="gwrap">
   <div class="gal" id="gal">
     <img src="img/hero-cama-caja.jpg" alt="Caja de parches Kinoki junto a la cama con los parches puestos en los pies">
-    <img src="img/orig-caja.jpg" alt="Caja de parches Kinoki con 10 parches">
-    <img src="img/flatlay.jpg" alt="Caja abierta con los 10 parches sobre bandeja de madera">
-    <img src="img/como-aplicar.jpg" alt="Manos pegando un parche en la planta del pie">
-    <img src="img/cama-medias.jpg" alt="Mujer descansando en la cama con medias puestas">
-    <img src="img/manana.jpg" alt="Mujer despertando descansada y estirándose">
-    <img src="img/orig-pasos.jpg" alt="Cuatro pasos para pegar el parche">
+    <img loading="lazy" decoding="async" src="img/orig-caja.jpg" alt="Caja de parches Kinoki con 10 parches">
+    <img loading="lazy" decoding="async" src="img/flatlay.jpg" alt="Caja abierta con los 10 parches sobre bandeja de madera">
+    <img loading="lazy" decoding="async" src="img/como-aplicar.jpg" alt="Manos pegando un parche en la planta del pie">
+    <img loading="lazy" decoding="async" src="img/cama-medias.jpg" alt="Mujer descansando en la cama con medias puestas">
+    <img loading="lazy" decoding="async" src="img/manana.jpg" alt="Mujer despertando descansada y estirándose">
+    <img loading="lazy" decoding="async" src="img/orig-pasos.jpg" alt="Cuatro pasos para pegar el parche">
   </div>
   <button class="gnav p" id="gp" aria-label="Imagen anterior">‹</button>
   <button class="gnav n" id="gn" aria-label="Imagen siguiente">›</button>
@@ -132,9 +142,14 @@ linear-gradient(#1f4d3a,#1f4d3a) 0 0/100% 2px no-repeat;background-color:#fff}
   <p class="lead">Pégalos antes de dormir y regálale a tus pies un descanso de spa en casa. <b>Este diciembre, regala (o regálate) descanso.</b></p>
 
   <div class="offers" id="offers">
-    <label class="of"><input type="radio" name="of" id="of1" value="1"><div><b>1 caja</b><span>10 parches · 5 noches</span></div><div class="pr"><b>$ 12.000</b></div></label>
-    <label class="of"><span class="tag">MÁS VENDIDO</span><input type="radio" name="of" id="of2" value="2" checked><div><b>2 cajas</b><span>20 parches · ahorras $ 5.000 · 🎁 regalo</span></div><div class="pr"><s>$ 24.000</s><b>$ 19.000</b></div></label>
-    <label class="of"><span class="tag">🎄 REGALO PERFECTO</span><input type="radio" name="of" id="of3" value="3"><div><b>3 cajas</b><span>30 parches · para compartir</span></div><div class="pr"><s>$ 36.000</s><b>$ 27.000</b></div></label>
+    <label class="of"><input type="radio" name="of" id="of1" value="1"><div><b>1 caja</b><span>10 parches · 5 noches</span></div><div class="pr"><b>$ 38.000</b></div></label>
+    <label class="of"><span class="tag">MÁS VENDIDO</span><input type="radio" name="of" id="of2" value="2" checked><div><b>2 cajas</b><span>20 parches · ahorras $ 28.100</span></div><div class="pr"><s>$ 76.000</s><b>$ 47.900</b></div></label>
+    <label class="of"><span class="tag">🎄 REGALO PERFECTO</span><input type="radio" name="of" id="of3" value="3"><div><b>3 cajas</b><span>30 parches · ahorras $ 60.100</span></div><div class="pr"><s>$ 114.000</s><b>$ 53.900</b></div></label>
+    <label class="of"><input type="radio" name="of" id="of4" value="4"><div><b>4 cajas</b><span>40 parches · ahorras $ 94.100</span></div><div class="pr"><s>$ 152.000</s><b>$ 57.900</b></div></label>
+    <label class="of"><input type="radio" name="of" id="of5" value="5"><div><b>5 cajas</b><span>50 parches · ahorras $ 122.100</span></div><div class="pr"><s>$ 190.000</s><b>$ 67.900</b></div></label>
+    <label class="of"><input type="radio" name="of" id="of6" value="6"><div><b>6 cajas</b><span>60 parches · ahorras $ 155.100</span></div><div class="pr"><s>$ 228.000</s><b>$ 72.900</b></div></label>
+    <label class="of"><span class="tag">MEJOR PRECIO</span><input type="radio" name="of" id="of10" value="10"><div><b>10 cajas</b><span>100 parches · ahorras $ 282.100</span></div><div class="pr"><s>$ 380.000</s><b>$ 97.900</b></div></label>
+    <label class="of"><input type="radio" name="of" id="of12" value="12"><div><b>12 cajas</b><span>120 parches · ahorras $ 348.100</span></div><div class="pr"><s>$ 456.000</s><b>$ 107.900</b></div></label>
   </div>
 
   <a class="btn" href="#pedido">QUIERO MI PROMO DE NAVIDAD 🎁<small>Empaque de regalo gratis · Pagas al recibir</small></a>
@@ -193,7 +208,7 @@ linear-gradient(#1f4d3a,#1f4d3a) 0 0/100% 2px no-repeat;background-color:#fff}
 <style>.prob{background:var(--cr)}.prob img{border-radius:16px;margin:18px 0 14px}.prob ul{margin:0;padding:0;list-style:none;display:grid;gap:8px}.prob li{background:#fff;border-radius:10px;padding:10px 12px;font-size:15px}</style>
 <section class="sec prob">
   <h2>¿Llegas a casa y lo primero es quitarte los zapatos?</h2>
-  <img src="img/sofa-cansada.jpg" alt="Mujer cansada en el sofá sobándose los pies">
+  <img loading="lazy" decoding="async" src="img/sofa-cansada.jpg" alt="Mujer cansada en el sofá sobándose los pies">
   <ul>
     <li>😩 Pies pesados después de un día de pie</li>
     <li>🥿 Zapatos que aprietan hasta la noche</li>
@@ -205,18 +220,20 @@ linear-gradient(#1f4d3a,#1f4d3a) 0 0/100% 2px no-repeat;background-color:#fff}
 <section class="sec">
   <h2>Mira el ritual en 30 segundos</h2>
   <p class="sub">Pegas, duermes y lo retiras al despertar.</p>
-  <video src="video/kinoki-vsl-30s.mp4" poster="video/poster.jpg" controls muted playsinline loop autoplay preload="metadata" style="display:block;width:100%;aspect-ratio:9/16;border-radius:16px;margin-top:16px;background:#1f4d3a"></video>
+  <video preload="none" src="video/kinoki-vsl-30s.mp4" poster="video/poster.jpg" controls muted playsinline loop autoplay style="display:block;width:100%;aspect-ratio:9/16;border-radius:16px;margin-top:16px;background:#1f4d3a"></video>
 </section>
 
 <!-- ===== 6. Beneficios ===== -->
 <style>.ben img{border-radius:16px;margin:18px 0}.ben .grid{display:grid;gap:10px}.ben .grid div{display:grid;grid-template-columns:40px 1fr;gap:10px;align-items:center}.ben .grid i{width:40px;height:40px;border-radius:10px;background:#e6f0ea;display:grid;place-items:center;font-style:normal;font-size:20px}.ben b{font-family:Outfit;font-size:17px}.ben span{display:block;color:var(--mut);font-size:14px}</style>
 <section class="sec ben">
   <h2>Un momento solo para ti</h2>
-  <img src="img/cama-medias.jpg" alt="Mujer relajada en la cama">
+  <img loading="lazy" decoding="async" src="img/cama-medias.jpg" alt="Mujer relajada en la cama">
   <div class="grid">
     <div><i>🌙</i><p style="margin:0"><b>Ritual relajante</b><span>Una pausa de autocuidado antes de dormir.</span></p></div>
     <div><i>🪶</i><p style="margin:0"><b>Sensación de pies livianos</b><span>Así lo describen quienes los usan al despertar.</span></p></div>
     <div><i>⏱️</i><p style="margin:0"><b>1 minuto</b><span>Sin cremas, sin agua, sin ensuciar.</span></p></div>
+    <div><i>😴</i><p style="margin:0"><b>Noches más tranquilas</b><span>Un ritual simple que te ayuda a desconectar del día.</span></p></div>
+    <div><i>✨</i><p style="margin:0"><b>Despierta con ligereza</b><span>Esa sensación de pies renovados al levantarte.</span></p></div>
     <div><i>🎁</i><p style="margin:0"><b>Ideal para regalar</b><span>A mamá, a tu pareja o a quien trabaja de pie.</span></p></div>
   </div>
 </section>
@@ -226,7 +243,7 @@ linear-gradient(#1f4d3a,#1f4d3a) 0 0/100% 2px no-repeat;background-color:#fff}
 <section class="sec car">
   <h2>Qué trae tu caja</h2>
   <p class="sub">Todo listo para 5 noches de descanso.</p>
-  <img src="img/flatlay.jpg" alt="Caja abierta con 10 parches">
+  <img loading="lazy" decoding="async" src="img/flatlay.jpg" alt="Caja abierta con 10 parches">
   <ul>
     <li><b>10 parches</b>1 caja = 5 noches (1 por pie)</li>
     <li><b>Adhesivo</b>Borde que se pega firme</li>
@@ -309,7 +326,7 @@ linear-gradient(#1f4d3a,#1f4d3a) 0 0/100% 2px no-repeat;background-color:#fff}
 <style>.uso{background:var(--cr)}.uso img{border-radius:16px;margin:18px 0;background:#fff}.uso ol{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;counter-reset:s}.uso li{background:#fff;border-radius:12px;padding:12px;font-size:14px;counter-increment:s}.uso li::before{content:counter(s);display:grid;place-items:center;width:28px;height:28px;border-radius:28px;background:var(--g);color:#fff;font:800 14px Outfit;margin-bottom:6px}</style>
 <section class="sec uso">
   <h2>Cómo usarlos</h2>
-  <img src="img/como-aplicar.jpg" alt="Pegando el parche en la planta del pie">
+  <img loading="lazy" decoding="async" src="img/como-aplicar.jpg" alt="Pegando el parche en la planta del pie">
   <ol>
     <li>Lava y seca bien tus pies</li>
     <li>Retira el papel del adhesivo</li>
@@ -343,7 +360,7 @@ linear-gradient(#1f4d3a,#1f4d3a) 0 0/100% 2px no-repeat;background-color:#fff}
   </div>
   <div class="xbox">
     <b>🎁 Empaque de regalo GRATIS</b>
-    <p>Elige 3 cajas por solo <b style="display:inline;font-size:inherit">$ 27.000</b> y comparte la Navidad. Envío gratis a toda Colombia.</p>
+    <p>Elige 3 cajas por solo <b style="display:inline;font-size:inherit">$ 53.900</b> y comparte la Navidad. Envío gratis a toda Colombia.</p>
     <a class="btn" href="#pedido">QUIERO REGALAR 🎄<small>Pagas al recibir · Garantía 15 días</small></a>
   </div>
 </section>
@@ -378,13 +395,13 @@ linear-gradient(#1f4d3a,#1f4d3a) 0 0/100% 2px no-repeat;background-color:#fff}
     🎅 Quedan <b id="stock2">17</b> cajas con la promo · Termina en <b id="cd2">00:00:00</b>
   </div>
   <form id="fp">
-    <label>Oferta<select id="fo"><option value="1">1 caja – $ 12.000</option><option value="2" selected>2 cajas – $ 19.000</option><option value="3">3 cajas – $ 27.000</option></select></label>
+    <label>Oferta<select id="fo"><option value="1">1 caja – $ 38.000</option><option value="2" selected>2 cajas – $ 47.900</option><option value="3">3 cajas – $ 53.900</option><option value="4">4 cajas – $ 57.900</option><option value="5">5 cajas – $ 67.900</option><option value="6">6 cajas – $ 72.900</option><option value="10">10 cajas – $ 97.900</option><option value="12">12 cajas – $ 107.900</option></select></label>
     <label>Nombre completo<input id="fn" autocomplete="name" required></label>
-    <label>WhatsApp<input id="ft" type="tel" inputmode="tel" autocomplete="tel" required></label>
+    <label>WhatsApp<input id="ft" type="tel" inputmode="tel" autocomplete="tel" required pattern="[0-9 +()\-]{7,16}" title="Escribe tu número de WhatsApp (solo números)" placeholder="Ej: 300 123 4567"></label>
     <label>Departamento<input id="fd" required></label>
     <label>Ciudad<input id="fc" autocomplete="address-level2" required></label>
     <label>Dirección completa<input id="fa" autocomplete="street-address" required></label>
-    <div class="tot"><span>Total a pagar al recibir</span><span id="tt">$ 19.000</span></div>
+    <div class="tot"><span>Total a pagar al recibir</span><span id="tt">$ 47.900</span></div>
     <button class="btn" type="submit">RESERVAR MI PROMO DE NAVIDAD<small>Pagas solo cuando llegue a tu casa</small></button>
     <div class="ok" id="ok"></div>
   </form>
@@ -413,13 +430,24 @@ const t=new Date();
 document.getElementById('eta1').textContent=f(add(t,2));
 document.getElementById('eta2').textContent=f(add(t,5));
 
-const P={1:'$ 12.000',2:'$ 19.000',3:'$ 27.000'};
+const P={1:'$ 38.000',2:'$ 47.900',3:'$ 53.900',4:'$ 57.900',5:'$ 67.900',6:'$ 72.900',10:'$ 97.900',12:'$ 107.900'};
 const fo=document.getElementById('fo'),tt=document.getElementById('tt');
 const sync=v=>{fo.value=v;tt.textContent=P[v];const r=document.getElementById('of'+v);if(r)r.checked=true};
 document.querySelectorAll('#offers input').forEach(r=>r.addEventListener('change',()=>sync(r.value)));
 fo.addEventListener('change',()=>sync(fo.value));
 const SHEET_URL='https://script.google.com/macros/s/AKfycbzcwetYHELMXWb7__fzhkRrxRF2QjD4GzdUU1rEoNbleG0-rK4s5fT9AhbCA86ECFri4w/exec';
 const fp=document.getElementById('fp'),ok=document.getElementById('ok');
+
+/* ===== TikTok: InitiateCheckout con el valor del paquete elegido ===== */
+const TT_VAL={1:38000,2:47900,3:53900,4:57900,5:67900,6:72900,10:97900,12:107900};
+let icSent=false;
+const sendIC=()=>{
+  if(icSent||typeof ttq==='undefined')return;icSent=true;
+  const q=+fo.value;
+  ttq.track('InitiateCheckout',{content_name:'Parches Kinoki - '+q+(q>1?' cajas':' caja'),content_id:'84894',content_type:'product',quantity:q,value:TT_VAL[q],currency:'COP'});
+};
+fp.addEventListener('focusin',sendIC);
+fp.addEventListener('input',sendIC);
 fp.addEventListener('submit',async e=>{
   e.preventDefault();
   const b=fp.querySelector('button[type=submit]');if(b.disabled)return;
@@ -438,7 +466,8 @@ fp.addEventListener('submit',async e=>{
   });
   try{
     await fetch(SHEET_URL,{method:'POST',mode:'no-cors',body:data});
-    const params=new URLSearchParams({nombre,oferta:fo.value,ciudad,tel});
+    try{sessionStorage.setItem('pl_pedido',JSON.stringify({nombre,ciudad}))}catch(_){}
+    const params=new URLSearchParams({oferta:fo.value});
     location.href='gracias.html?'+params.toString();
   }catch(err){
     ok.textContent='No pudimos enviar tu pedido. Revisa tu conexión e inténtalo de nuevo.';

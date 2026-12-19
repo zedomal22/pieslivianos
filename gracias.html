@@ -11,8 +11,35 @@
   gtag('js', new Date());
   gtag('config', 'AW-18642625539');
 </script>
+<!-- TikTok Pixel - Base -->
+<script>
+!function (w, d, t) {
+  w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var i="https://analytics.tiktok.com/i18n/pixel/events.js";ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=i,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script");n.type="text/javascript",n.async=!0,n.src=i+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+  ttq.load('DC3T7AJC77U2HLQ2D7VG');
+  ttq.page();
+}(window, document, 'ttq');
+</script>
+<!-- Fim TikTok Pixel - Base -->
 <script>
   gtag('event', 'conversion', {'send_to': 'AW-18642625539/xrN7CL6xvM8dEIPIv7lF'});
+</script>
+<script>
+  /* TikTok: Purchase con el valor del paquete elegido (se envía una sola vez por pedido) */
+  (function(){
+    var q = parseInt(new URLSearchParams(location.search).get('oferta'), 10);
+    var VAL = {1:38000,2:47900,3:53900,4:57900,5:67900,6:72900,10:97900,12:107900};
+    if (!VAL[q]) return;
+    var key = 'tt_purchase_' + location.search;
+    try { if (sessionStorage.getItem(key)) return; sessionStorage.setItem(key, '1'); } catch(e) {}
+    ttq.track('Purchase', {
+      content_name: 'Parches Kinoki - ' + q + (q > 1 ? ' cajas' : ' caja'),
+      content_id: '84894',
+      content_type: 'product',
+      quantity: q,
+      value: VAL[q],
+      currency: 'COP'
+    });
+  })();
 </script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
@@ -82,15 +109,17 @@ h1{font-size:30px;color:var(--g);margin-bottom:10px}
 <script>
 {
   const q = new URLSearchParams(location.search);
-  const nombre = (q.get('nombre') || '').trim();
+  let saved = {};
+  try { saved = JSON.parse(sessionStorage.getItem('pl_pedido') || '{}'); } catch (e) {}
+  const nombre = String(saved.nombre || '').trim();
   const oferta = q.get('oferta') || '';
-  const ciudad = (q.get('ciudad') || '').trim();
-  const tel = (q.get('tel') || '').trim();
-
-  const precios = { '1': '1 caja · $ 12.000', '2': '2 cajas · $ 19.000', '3': '3 cajas · $ 27.000' };
+  const ciudad = String(saved.ciudad || '').trim();
+  
+  const precios = {'1': '1 caja · $ 38.000', '2': '2 cajas · $ 47.900', '3': '3 cajas · $ 53.900', '4': '4 cajas · $ 57.900', '5': '5 cajas · $ 67.900', '6': '6 cajas · $ 72.900', '10': '10 cajas · $ 97.900', '12': '12 cajas · $ 107.900'};
   const msg = document.getElementById('msg');
   if (nombre) {
-    msg.innerHTML = `¡Gracias, <b>${nombre.split(' ')[0]}</b>! Recibimos tu pedido. En breve un asesor de <b>PiesLivianos</b> te escribirá por WhatsApp para confirmar los datos de envío.`;
+    msg.innerHTML = '¡Gracias, <b></b>! Recibimos tu pedido. En breve un asesor de <b>PiesLivianos</b> te escribirá por WhatsApp para confirmar los datos de envío.';
+    msg.querySelector('b').textContent = nombre.split(' ')[0];
   }
 
   const box = document.getElementById('resumen');
